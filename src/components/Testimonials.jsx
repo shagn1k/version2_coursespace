@@ -38,13 +38,7 @@ export default function Testimonials() {
               </div>
 
               {/* Navigation button */}
-              <button
-                id="testimonial-next"
-                className="w-9 h-9 rounded-full bg-green-500 flex items-center justify-center text-white hover:bg-green-600 transition-colors"
-                aria-label="Next testimonial"
-              >
-                <ChevronRight size={18} />
-              </button>
+              
             </div>
           </div>
 

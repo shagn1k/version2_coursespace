@@ -3,7 +3,7 @@ export default function Newsletter() {
     <section className="w-full bg-gray-50 py-10 px-6 lg:px-12">
       <div className="max-w-6xl mx-auto">
         {/* Orange rounded container */}
-        <div className="bg-amber-400 rounded-3xl py-14 px-8 flex flex-col items-center text-center">
+        <div className="bg-[#DD9424] rounded-3xl py-14 px-8 flex flex-col items-center text-center">
           <h2 className="text-2xl font-bold text-white mb-2">
             Subscribe to Our News Letter
           </h2>
