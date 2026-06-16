@@ -1,0 +1,32 @@
+export const courses = [
+  {
+    id: 1,
+    title: 'Android Development from Zero to Hero',
+    category: 'Development',
+    rating: 4,
+    reviews: 8,
+    price: 25,
+    image: 'https://placehold.co/400x220/1a1a2e/ffffff?text=Android+Dev',
+    level: 'Beginner',
+  },
+  {
+    id: 2,
+    title: 'UI/UX Complete Guide',
+    category: 'Design',
+    rating: 4,
+    reviews: 15,
+    price: 29,
+    image: 'https://placehold.co/400x220/2d3748/ffffff?text=UI+UX+Guide',
+    level: 'Intermediate',
+  },
+  {
+    id: 3,
+    title: 'Basic Machine Learning',
+    category: 'Data Science',
+    rating: 4,
+    reviews: 7,
+    price: 30,
+    image: 'https://placehold.co/400x220/1a365d/ffffff?text=Machine+Learning',
+    level: 'Beginner',
+  },
+];
